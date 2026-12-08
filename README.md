@@ -1,15 +1,11 @@
-# Probability
+# MATH 220 · Probability
 
-Welcome to the Winter 2027 edition of Probability (MATH 220)! All course materials can be found on this GitHub page. Please see the [course syllabus](syllabus/) for details.
+Welcome to the Winter 2027 edition of Probability (MATH 220) at the University of Austin. All course materials are posted here.
 
-**Instructor:**  
-- Prof. David Puelz. Individual meetings can be booked at the following [link](https://calendly.com/dpuelz). Office hours: Please consult the webpage.
-
-**Email:** [dpuelz@uaustin.org](mailto:dpuelz@uaustin.org)
-
-**Meeting Schedule:** TBA
-
-**Term:** Begins Monday, January 4, 2027.
+- **Instructor:** David Puelz · [dpuelz@uaustin.org](mailto:dpuelz@uaustin.org)
+- **Meetings:** TBA
+- **Term:** Begins Monday, January 4, 2027
+- **Syllabus:** Posted soon
 
 ## Course Description
 
@@ -21,10 +17,7 @@ _Coming soon._
 
 ## Lecture Notes
 
-Lecture notes are posted here as the course progresses. Parts are presented in class; the rest is assigned reading.
-
-| Topic | Notes | Slides | Code |
-|---|---|---|---|
+Notes are posted here as the course progresses. Parts are presented in class; the rest is assigned reading.
 
 ## Assignments
 

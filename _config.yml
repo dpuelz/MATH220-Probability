@@ -1,3 +1,14 @@
 title: "Probability"
-description: "MATH 220 — University of Austin, Winter 2027"
-theme: jekyll-theme-minimal
+code: "MATH 220"
+term: "Winter 2027"
+repo: "MATH220-Probability"
+accent: "#0f7a63"
+accent_dark: "#4fd1ae"
+glyph: "P"
+blurb: "Reasoning under uncertainty — from counting and coin flips to Bayes' theorem, the normal distribution, and information."
+markdown: kramdown
+kramdown:
+  auto_ids: true
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
