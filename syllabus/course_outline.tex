@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+
+% ============================================================
+% Probability (MATH 220)
+% Formatted to match the UATX curriculum documents
+% ============================================================
+
+\usepackage[letterpaper,margin=2in]{geometry}
+\usepackage{amssymb}
+\usepackage{needspace}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[shortlabels]{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\pagestyle{plain}
+\setlist[itemize]{leftmargin=1.6em, itemsep=2pt, topsep=2pt}
+
+% emphasis via small caps (no bold), matching the curriculum documents
+\renewcommand{\textbf}[1]{{\scshape #1}}
+
+% Section heading: lightweight small caps, no rule
+\newcommand{\heading}[1]{%
+  \par\medskip\needspace{4\baselineskip}%
+  {\large\scshape #1}\par\smallskip
+}
+
+\begin{document}
+
+% ---------------- Header ----------------
+{\LARGE\scshape Probability}\par\medskip
+{\itshape MATH 220, 3 credits}\par\smallskip
+{\itshape The University of Austin}
+
+\bigskip
+\hrule
+\bigskip
+
+\textbf{Instructor:} David Puelz \\
+\textbf{Course Webpage:} \href{https://github.com/dpuelz/MATH220-Probability}{https://github.com/dpuelz/MATH220-Probability} \\
+\textbf{Email:} \href{mailto:dpuelz@uaustin.org}{dpuelz@uaustin.org} \\
+\textbf{Meeting Schedule:} T/Th \quad 10:00a--11:15a, Plato Classroom 209 \\
+\textbf{Office Hours:} Please consult the webpage
+
+\heading{Course Description}
+A course in probability for the sciences, built from the axioms with an emphasis on Bayesian reasoning and simulation. Discrete and continuous random variables, counting, the multivariate normal distribution, Bayes' theorem, estimation, and Markov chains, with applications in physics and finance.
+
+\heading{Course Objectives}
+\begin{itemize}
+  \item Read and write mathematical statements and short proofs
+  \item Derive results in probability from its axioms
+  \item Work with discrete, continuous, and multivariate random variables
+  \item Use Bayes' theorem and simulation to learn from data
+\end{itemize}
+
+\heading{Required Readings}
+Course notes are posted on the course webpage. No textbook is required.
+
+\heading{Course Cadence}
+The course runs in five two-week blocks. Each block has three lectures followed by a quiz, which takes the entire fourth class: Thursday, January 14; Thursday, January 28; Thursday, February 11; Thursday, February 25; and Thursday, March 11. There will be 5 homework assignments, one per block. We will have a cumulative final exam during the scheduled exam time (week 11).
+
+\heading{Evaluation}
+The class grade is comprised of the following:
+\begin{itemize}
+  \item Homework, graded on completion (20\%)
+  \item Quizzes (50\%)
+  \item Final exam (30\%)
+\end{itemize}
+
+\heading{Topics}
+We will cover the following topics: (\textit{i}) the language of mathematics and proof, (\textit{ii}) the axioms of probability and counting, (\textit{iii}) conditional probability and Bayes' theorem, (\textit{iv}) discrete random variables, (\textit{v}) continuous random variables, (\textit{vi}) simulation and Monte Carlo, (\textit{vii}) random vectors and the multivariate normal distribution, (\textit{viii}) Bayesian inference and maximum likelihood, and (\textit{ix}) Markov chains.
+
+Below is a timeline for the term. It is subject to change as we make our way through these topics. Please also pay attention to the course website.
+
+\begin{center}
+\resizebox{\linewidth}{!}{%
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Week} & \textbf{Topics} \\
+\midrule
+1 (Jan 5) & Language of mathematics and proof; axioms, addition rule, counting \\
+2 (Jan 12) & Conditional probability, independence, Bayes' theorem; \textit{Quiz 1 (Thu)} \\
+3 (Jan 19) & Discrete random variables and distributions; mean and variance \\
+4 (Jan 26) & Joint, marginal, and conditional distributions; \textit{Quiz 2 (Thu)} \\
+5 (Feb 2) & Continuous random variables; uniform, exponential, normal \\
+6 (Feb 9) & Simulation and Monte Carlo; \textit{Quiz 3 (Thu)} \\
+7 (Feb 16) & Random vectors and covariance; the multivariate normal \\
+8 (Feb 23) & Conditioning and Gaussian Bayes; \textit{Quiz 4 (Thu)} \\
+9 (Mar 2) & Bayesian inference and maximum likelihood; Bayes by simulation \\
+10 (Mar 9) & Markov chains and MCMC; \textit{Quiz 5 (Thu)} \\
+11 (Mar 15) & \textit{final exams Mar 16--19} \\
+\bottomrule
+\end{tabular}%
+}
+\end{center}
+
+The term runs Monday, January 4 through Monday, March 15, with final exams March 16--19. Add/drop closes Wednesday, January 13; the last day to withdraw is Wednesday, February 17.
+
+\heading{Accessibility Statement}
+Please review the University Accessibility Statement in the academic catalog. Qualified students may request reasonable accommodations by contacting the Provost's Office at \href{mailto:accommodations@uaustin.org}{accommodations@uaustin.org}. Disclosure is voluntary, but accommodations are not provided without formal disclosure. The University will make reasonable accommodations for students with disabilities in compliance with Section 504 of the Rehabilitation Act and the Americans with Disabilities Act. The purpose of accommodations is to provide equal access to educational opportunities for eligible students with academic and/or physical disabilities.
+
+\heading{Attendance Policy}
+Attendance is mandatory. If you don't show up, you will fail the course. Each student may miss up to 10\% of classes for any reason---no excuse required and without penalty---corresponding to 1, 2, or 3 classes in a 1.5, 3.0, or 4.5 credit course, respectively. \emph{This course is 3.0 credits, so two absences are allowed without penalty.} Any additional absences will result in a final grade penalty of 12\% (1.5 credits), 6\% (3.0 credits), or 4\% (4.5 credits), regardless of the reason. Missing more than 25\% of classes---including the allowable absences---without an approved medical excuse will result in failing the course. Being more than 20 minutes late to class counts as an unapproved absence.
+
+Absences are excused only when approved under university policy: obligations of university interest (Provost); medical or bereavement emergencies, or civic obligations such as jury duty or military service (Students \& Community). Submit a request with supporting documentation within three business days of the absence. Excused absences permit makeup of missed coursework without penalty; unexcused absences do not permit makeup of missed in-class work.
+
+\heading{Showing Work}
+On all course deliverables, there is an expectation of showing how you got to an answer. If you show a partially correct sequence of steps to a wrong answer, you may be awarded partial credit (at the discretion of the instructor). If you only write down the correct answer, you will not receive any credit. I will not award credit to random guessing and shoddy, vague, or unclear supporting work. This is part of the pedagogical design---demonstrate to me that you know what you're doing!
+
+\heading{Late Policy}
+Sometimes we have bad days, bad weeks, and bad terms. In an effort to accommodate any unexpected, unfortunate personal crisis, I have built a grace policy into the course: that is, a one-time, three-day grace period for one homework assignment. You do not have to utilize this policy, but if you find yourself struggling with unexpected personal events, I encourage you to e-mail me as soon as possible to notify us that you are using the grace policy. \emph{All other late assignments will be penalized 20 percentage points per day or partial day that they are late.}
+
+\heading{STEM Center Learning Objectives}
+This is an intellectual foundations course that contributes to the following STEM Center learning objectives:
+\begin{itemize}
+  \item[$\rightarrow$] Speak, read, and write in mathematical language.
+  \item[$\rightarrow$] Formulate and solve quantitative problems using appropriate technical language, models, and techniques.
+  \item[$\rightarrow$] Collect and analyze data using appropriate technology tools.
+  \item[$\rightarrow$] Communicate technical solutions clearly through writing, speaking, and visualization.
+\end{itemize}
+
+\heading{Final Course Notes: AI and Academic Misconduct}
+You are encouraged to use AI tools to the fullest extent on homework and coding---as collaborators, tutors, and calculators. Learn as much as you can with them. Quizzes and the exam are how I assess what you have actually learned; treat them accordingly. I have zero tolerance for academic misconduct on quizzes or the exam (including copying from others or unauthorized materials). A violation earns an automatic zero on that deliverable.
+
+\end{document}

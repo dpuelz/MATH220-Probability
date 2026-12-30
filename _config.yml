@@ -5,7 +5,7 @@ repo: "MATH220-Probability"
 accent: "#0f7a63"
 accent_dark: "#4fd1ae"
 glyph: "P"
-blurb: "Reasoning under uncertainty — from counting and coin flips to Bayes' theorem, the normal distribution, and information."
+blurb: "Probability from the axioms — random variables, Bayesian inference, and simulation."
 markdown: kramdown
 kramdown:
   auto_ids: true
