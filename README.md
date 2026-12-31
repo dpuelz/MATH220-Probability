@@ -68,8 +68,6 @@ The course runs in five two-week blocks. Each block has three lectures followed 
 
 ## Readings
 
-_Weeks and readings are posted one week in advance._
-
 The main reference is **Joseph K. Blitzstein and Jessica Hwang, _Introduction to Probability_, 2nd edition** (Chapman & Hall/CRC, 2019), which is free to read online at [probabilitybook.net](https://probabilitybook.net). No textbook is required; the readings below are recommended companions to the lectures.
 
 Each block also has a **block readings PDF** hosted on this site, assembled from openly licensed MIT and Dartmouth readings, plus one or two short articles.

@@ -4,8 +4,6 @@ One PDF per two-week block.
 
 **Main reference for the course:** Joseph K. Blitzstein and Jessica Hwang, *Introduction to Probability*, 2nd ed., [probabilitybook.net](https://probabilitybook.net).
 
-_Weeks and readings are posted one week in advance._
-
 <table>
 <thead>
 <tr>
