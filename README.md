@@ -18,12 +18,22 @@ The course runs in five two-week blocks. Each block has three lectures followed 
 | Block | Dates | Topic | Quiz |
 |---|---|---|---|
 | 1 | Jan 5–14 | Axioms, Counting & Bayes | Thu Jan 14 |
+<!--
 | 2 | Jan 19–28 | Discrete Random Variables | Thu Jan 28 |
+-->
+<!--
 | 3 | Feb 2–11 | Continuous Random Variables | Thu Feb 11 |
+-->
+<!--
 | 4 | Feb 16–25 | Random Vectors & the Multivariate Normal | Thu Feb 25 |
+-->
+<!--
 | 5 | Mar 2–11 | Bayesian Inference & Simulation | Thu Mar 11 |
+-->
 
 ## Readings
+
+_Weeks and readings are posted one week in advance._
 
 The main reference is **Joseph K. Blitzstein and Jessica Hwang, _Introduction to Probability_, 2nd edition** (Chapman & Hall/CRC, 2019), which is free to read online at [probabilitybook.net](https://probabilitybook.net). No textbook is required; the readings below are recommended companions to the lectures.
 
@@ -43,6 +53,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
   - Ben Goldacre, [Prosecuting and defending by numbers](https://www.theguardian.com/science/2006/oct/28/uknews1) (The Guardian, on the Sally Clark case)
   - [Maths in a minute: The prosecutor's fallacy](https://plus.maths.org/maths-minute-prosecutor-s-fallacy) (Plus Magazine)
 
+<!--
 ### Block 2 (Jan 19–28): Discrete Random Variables
 
 - **Tue Jan 19:** Random variables, pmf, CDF; Bernoulli, Binomial, Uniform, Poisson
@@ -55,7 +66,9 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Articles:**
   - [Maths in a minute: Expectation](https://plus.maths.org/maths-minute-expectation) (Plus Magazine)
   - John Haigh, [Blast it like Beckham?](https://plus.maths.org/blast-it-beckham) (Plus Magazine; uses the Poisson distribution)
+-->
 
+<!--
 ### Block 3 (Feb 2–11): Continuous Random Variables
 
 - **Tue Feb 2:** Densities, CDF; Uniform and Exponential
@@ -68,7 +81,9 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Articles:**
   - [Maths in a minute: The normal distribution](https://plus.maths.org/normal-distribution) (Plus Magazine)
   - Rick Wicklin, [Monte Carlo estimates of pi and an important statistical lesson](https://blogs.sas.com/content/iml/2016/03/14/monte-carlo-estimates-of-pi.html) (The DO Loop)
+-->
 
+<!--
 ### Block 4 (Feb 16–25): Random Vectors & the Multivariate Normal
 
 - **Tue Feb 16:** Random vectors; matrix basics; covariance matrix
@@ -81,7 +96,9 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Articles:**
   - [Maths in a minute: Regression to the mean](https://plus.maths.org/maths-minute-regression-mean) (Plus Magazine)
   - Andrew Stickland, [Coincidence, correlation and chance](https://plus.maths.org/coincidence-correlation-and-chance) (Plus Magazine)
+-->
 
+<!--
 ### Block 5 (Mar 2–11): Bayesian Inference & Simulation
 
 - **Tue Mar 2:** Bayes for parameters; maximum likelihood
@@ -95,6 +112,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Articles:**
   - [Maths in a minute: Bayes' theorem for beginners](https://plus.maths.org/maths-minute-bayes-theorem-beginners) (Plus Magazine)
   - [Life on the beach with Markov chains](https://plus.maths.org/life-beach-markov-chains) (Plus Magazine)
+-->
 
 ### Reading licenses
 
