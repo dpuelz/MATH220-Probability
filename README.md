@@ -68,7 +68,9 @@ The course runs in five two-week blocks. Each block has three lectures followed 
 
 ## Readings
 
-The main reference is **Joseph K. Blitzstein and Jessica Hwang, _Introduction to Probability_, 2nd edition** (Chapman & Hall/CRC, 2019), which is free to read online at [probabilitybook.net](https://probabilitybook.net). No textbook is required; the readings below are recommended companions to the lectures.
+These readings are optional supplements to the lecture notes from class, for when something is unclear or you would like another explanation.
+
+An optional reference is **Joseph K. Blitzstein and Jessica Hwang, _Introduction to Probability_, 2nd edition** (Chapman & Hall/CRC, 2019), which is free to read online at [probabilitybook.net](https://probabilitybook.net). No textbook is required.
 
 Each block also has a **block readings PDF** hosted on this site, assembled from openly licensed MIT and Dartmouth readings, plus one or two short articles.
 
@@ -125,7 +127,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Thu Feb 25:** Quiz 4
 
 - **Blitzstein & Hwang:** Chapter 7, Joint distributions (§7.1, §7.3 Covariance and correlation, §7.5 Multivariate Normal); Appendix A.3 (matrices)
-- **Readings:** [Block 4 readings](readings/block04_readings.pdf) (MIT 18.05: joint distributions and independence, covariance and correlation). The hosted open readings do not cover the multivariate Normal; for that, read Blitzstein & Hwang §7.5.
+- **Readings:** [Block 4 readings](readings/block04_readings.pdf) (MIT 18.05: joint distributions and independence, covariance and correlation). The hosted open readings do not cover the multivariate Normal; for another explanation, see Blitzstein & Hwang §7.5.
 - **Articles:**
   - [Maths in a minute: Regression to the mean](https://plus.maths.org/maths-minute-regression-mean) (Plus Magazine)
   - Andrew Stickland, [Coincidence, correlation and chance](https://plus.maths.org/coincidence-correlation-and-chance) (Plus Magazine)
@@ -141,7 +143,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Mar 16–19:** Final exam
 
 - **Blitzstein & Hwang:** Chapter 8, §8.3 Beta (Beta–Binomial conjugacy); Chapter 11, Markov chains (§11.1, §11.3–11.4); Chapter 12, Markov chain Monte Carlo (§12.1 Metropolis–Hastings)
-- **Readings:** [Block 5 readings](readings/block05_readings.pdf) (MIT 18.05: maximum likelihood, Bayesian updating with discrete and continuous priors, posterior prediction, conjugate priors, probability intervals; Grinstead & Snell: Markov chains, stationary distributions). The hosted open readings do not cover MCMC; for that, read Blitzstein & Hwang Chapter 12.
+- **Readings:** [Block 5 readings](readings/block05_readings.pdf) (MIT 18.05: maximum likelihood, Bayesian updating with discrete and continuous priors, posterior prediction, conjugate priors, probability intervals; Grinstead & Snell: Markov chains, stationary distributions). The hosted open readings do not cover MCMC; for another explanation, see Blitzstein & Hwang Chapter 12.
 - **Articles:**
   - [Maths in a minute: Bayes' theorem for beginners](https://plus.maths.org/maths-minute-bayes-theorem-beginners) (Plus Magazine)
   - [Life on the beach with Markov chains](https://plus.maths.org/life-beach-markov-chains) (Plus Magazine)
