@@ -68,9 +68,9 @@ The course runs in five two-week blocks. Each block has three lectures followed 
 
 ## Readings
 
-These readings are optional supplements to the lecture notes from class, for when something is unclear or you would like another explanation.
+These readings supplement the lecture notes from class, for when something is unclear or you would like another explanation.
 
-An optional reference is **Joseph K. Blitzstein and Jessica Hwang, _Introduction to Probability_, 2nd edition** (Chapman & Hall/CRC, 2019), which is free to read online at [probabilitybook.net](https://probabilitybook.net). No textbook is required.
+A supplemental reference is **Joseph K. Blitzstein and Jessica Hwang, _Introduction to Probability_, 2nd edition** (Chapman & Hall/CRC, 2019), which is free to read online at [probabilitybook.net](https://probabilitybook.net). No textbook is required.
 
 Each block also has a **block readings PDF** hosted on this site, assembled from openly licensed MIT and Dartmouth readings, plus one or two short articles.
 

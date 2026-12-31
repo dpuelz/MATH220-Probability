@@ -1,10 +1,10 @@
 # MATH 220 Probability: block readings
 
-These readings are optional supplements to the lecture notes from class, for when something is unclear or you would like another explanation.
+These readings supplement the lecture notes from class, for when something is unclear or you would like another explanation.
 
 One PDF per two-week block.
 
-**Optional reference:** Joseph K. Blitzstein and Jessica Hwang, *Introduction to Probability*, 2nd ed., [probabilitybook.net](https://probabilitybook.net).
+**Supplemental reference:** Joseph K. Blitzstein and Jessica Hwang, *Introduction to Probability*, 2nd ed., [probabilitybook.net](https://probabilitybook.net).
 
 <table>
 <thead>
