@@ -15,21 +15,56 @@ A course in probability for the sciences, built from the axioms with an emphasis
 
 The course runs in five two-week blocks. Each block has three lectures followed by a quiz, which takes the whole fourth class of the block. There is one homework assignment per block and a cumulative final exam in finals week.
 
-| Block | Dates | Topic | Quiz |
-|---|---|---|---|
-| 1 | Jan 5–14 | Axioms, Counting & Bayes | Thu Jan 14 |
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Dates</th>
+<th>Topic</th>
+<th>Quiz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Jan 5–14</td>
+<td>Axioms, Counting &amp; Bayes</td>
+<td>Thu Jan 14</td>
+</tr>
 <!--
-| 2 | Jan 19–28 | Discrete Random Variables | Thu Jan 28 |
+<tr>
+<td>2</td>
+<td>Jan 19–28</td>
+<td>Discrete Random Variables</td>
+<td>Thu Jan 28</td>
+</tr>
 -->
 <!--
-| 3 | Feb 2–11 | Continuous Random Variables | Thu Feb 11 |
+<tr>
+<td>3</td>
+<td>Feb 2–11</td>
+<td>Continuous Random Variables</td>
+<td>Thu Feb 11</td>
+</tr>
 -->
 <!--
-| 4 | Feb 16–25 | Random Vectors & the Multivariate Normal | Thu Feb 25 |
+<tr>
+<td>4</td>
+<td>Feb 16–25</td>
+<td>Random Vectors &amp; the Multivariate Normal</td>
+<td>Thu Feb 25</td>
+</tr>
 -->
 <!--
-| 5 | Mar 2–11 | Bayesian Inference & Simulation | Thu Mar 11 |
+<tr>
+<td>5</td>
+<td>Mar 2–11</td>
+<td>Bayesian Inference &amp; Simulation</td>
+<td>Thu Mar 11</td>
+</tr>
 -->
+</tbody>
+</table>
 
 ## Readings
 
@@ -56,7 +91,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 <!--
 ### Block 2 (Jan 19–28): Discrete Random Variables
 
-- **Tue Jan 19:** Random variables, pmf, CDF; Bernoulli, Binomial, Uniform, Poisson
+- **Tue Jan 19:** Random variables, $$\mathrm{pmf}$$, $$\mathrm{CDF}$$; Bernoulli, Binomial, Uniform, Poisson
 - **Thu Jan 21:** Mean and variance
 - **Tue Jan 26:** Joint, marginal, and conditional distributions; Bayes for random variables
 - **Thu Jan 28:** Quiz 2
@@ -71,16 +106,16 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 <!--
 ### Block 3 (Feb 2–11): Continuous Random Variables
 
-- **Tue Feb 2:** Densities, CDF; Uniform and Exponential
+- **Tue Feb 2:** Densities, $$\mathrm{CDF}$$; Uniform and Exponential
 - **Thu Feb 4:** The Normal; functions of a random variable
-- **Tue Feb 9:** Simulation: inverse CDF, Monte Carlo
+- **Tue Feb 9:** Simulation: inverse $$\mathrm{CDF}$$, Monte Carlo
 - **Thu Feb 11:** Quiz 3
 
 - **Blitzstein & Hwang:** Chapter 5, Continuous random variables (§5.1–5.5, including §5.3 Universality of the Uniform); Chapter 8, §8.1 Change of variables
-- **Block readings PDF:** [block03_readings.pdf](readings/block03_readings.pdf) (MIT 18.05: continuous random variables, gallery of distributions, transformations, expectation and variance; Grinstead & Snell: uniform, exponential and normal densities, functions of a random variable, simulation by the inverse CDF)
+- **Block readings PDF:** [block03_readings.pdf](readings/block03_readings.pdf) (MIT 18.05: continuous random variables, gallery of distributions, transformations, expectation and variance; Grinstead & Snell: uniform, exponential and normal densities, functions of a random variable, simulation by the inverse $$\mathrm{CDF}$$)
 - **Articles:**
   - [Maths in a minute: The normal distribution](https://plus.maths.org/normal-distribution) (Plus Magazine)
-  - Rick Wicklin, [Monte Carlo estimates of pi and an important statistical lesson](https://blogs.sas.com/content/iml/2016/03/14/monte-carlo-estimates-of-pi.html) (The DO Loop)
+  - Rick Wicklin, [Monte Carlo estimates of $$\pi$$ and an important statistical lesson](https://blogs.sas.com/content/iml/2016/03/14/monte-carlo-estimates-of-pi.html) (The DO Loop)
 -->
 
 <!--

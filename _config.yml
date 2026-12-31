@@ -9,6 +9,7 @@ blurb: "Probability from the axioms — random variables, Bayesian inference, an
 markdown: kramdown
 kramdown:
   auto_ids: true
+  math_engine: mathjax
 defaults:
   - scope: {path: ""}
     values: {layout: default}
