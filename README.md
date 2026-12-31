@@ -149,10 +149,6 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
   - [Life on the beach with Markov chains](https://plus.maths.org/life-beach-markov-chains) (Plus Magazine)
 -->
 
-### Reading licenses
-
-The block readings PDFs contain unchanged page selections from MIT OpenCourseWare's 18.05 readings (Jeremy Orloff and Jonathan Bloom), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), and from Grinstead and Snell's _Introduction to Probability_ (Dartmouth), redistributable under the GNU Free Documentation License. Details are in [readings/README.md](readings/README.md). Blitzstein & Hwang is © 2019 Taylor & Francis Group and is linked at its official free online edition rather than hosted here.
-
 ## Lecture Notes
 
 Lecture notes are posted here after each class.
