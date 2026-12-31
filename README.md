@@ -5,7 +5,7 @@ Welcome to the Winter 2027 edition of Probability (MATH 220) at the University o
 - **Instructor:** David Puelz · [dpuelz@uaustin.org](mailto:dpuelz@uaustin.org)
 - **Meetings:** Tuesday and Thursday, 10:00–11:15 AM, Plato Classroom 209
 - **Term:** Classes run Tuesday, January 5 through Thursday, March 11, 2027; final exams March 16–19
-- **Syllabus:** [Course outline (PDF)](syllabus/course_outline.pdf)
+- **Syllabus:** [Course outline](syllabus/course_outline.pdf)
 
 ## Course Description
 
@@ -82,7 +82,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Thu Jan 14:** Quiz 1
 
 - **Blitzstein & Hwang:** Appendix A.1–A.2 (sets, functions); Chapter 1, Probability and counting (§1.2–1.6); Chapter 2, Conditional probability (§2.1–2.5, §2.8 Pitfalls and paradoxes)
-- **Block readings PDF:** [block01_readings.pdf](readings/block01_readings.pdf) (MIT 18.05: introduction, counting and sets, probability rules, conditional probability, independence and Bayes)
+- **Readings:** [Block 1 readings](readings/block01_readings.pdf) (MIT 18.05: introduction, counting and sets, probability rules, conditional probability, independence and Bayes)
 - **Articles:**
   - Miller and Sanjurjo, [Momentum isn't magic: vindicating the hot hand with the mathematics of streaks](https://theconversation.com/momentum-isnt-magic-vindicating-the-hot-hand-with-the-mathematics-of-streaks-74786) (The Conversation)
   - Ben Goldacre, [Prosecuting and defending by numbers](https://www.theguardian.com/science/2006/oct/28/uknews1) (The Guardian, on the Sally Clark case)
@@ -97,7 +97,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Thu Jan 28:** Quiz 2
 
 - **Blitzstein & Hwang:** Chapter 3, Random variables and their distributions (§3.1–3.3, §3.5–3.8); Chapter 4, Expectation (§4.1–4.2, §4.4–4.7); Chapter 7, §7.1 Joint, marginal, and conditional distributions
-- **Block readings PDF:** [block02_readings.pdf](readings/block02_readings.pdf) (MIT 18.05: discrete random variables, expected value, variance, joint distributions; Grinstead & Snell: joint distributions of random variables, the Poisson distribution)
+- **Readings:** [Block 2 readings](readings/block02_readings.pdf) (MIT 18.05: discrete random variables, expected value, variance, joint distributions; Grinstead & Snell: joint distributions of random variables, the Poisson distribution)
 - **Articles:**
   - [Maths in a minute: Expectation](https://plus.maths.org/maths-minute-expectation) (Plus Magazine)
   - John Haigh, [Blast it like Beckham?](https://plus.maths.org/blast-it-beckham) (Plus Magazine; uses the Poisson distribution)
@@ -112,7 +112,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Thu Feb 11:** Quiz 3
 
 - **Blitzstein & Hwang:** Chapter 5, Continuous random variables (§5.1–5.5, including §5.3 Universality of the Uniform); Chapter 8, §8.1 Change of variables
-- **Block readings PDF:** [block03_readings.pdf](readings/block03_readings.pdf) (MIT 18.05: continuous random variables, gallery of distributions, transformations, expectation and variance; Grinstead & Snell: uniform, exponential and normal densities, functions of a random variable, simulation by the inverse $$\mathrm{CDF}$$)
+- **Readings:** [Block 3 readings](readings/block03_readings.pdf) (MIT 18.05: continuous random variables, gallery of distributions, transformations, expectation and variance; Grinstead & Snell: uniform, exponential and normal densities, functions of a random variable, simulation by the inverse $$\mathrm{CDF}$$)
 - **Articles:**
   - [Maths in a minute: The normal distribution](https://plus.maths.org/normal-distribution) (Plus Magazine)
   - Rick Wicklin, [Monte Carlo estimates of $$\pi$$ and an important statistical lesson](https://blogs.sas.com/content/iml/2016/03/14/monte-carlo-estimates-of-pi.html) (The DO Loop)
@@ -127,7 +127,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Thu Feb 25:** Quiz 4
 
 - **Blitzstein & Hwang:** Chapter 7, Joint distributions (§7.1, §7.3 Covariance and correlation, §7.5 Multivariate Normal); Appendix A.3 (matrices)
-- **Block readings PDF:** [block04_readings.pdf](readings/block04_readings.pdf) (MIT 18.05: joint distributions and independence, covariance and correlation). The hosted open readings do not cover the multivariate Normal; for that, read Blitzstein & Hwang §7.5.
+- **Readings:** [Block 4 readings](readings/block04_readings.pdf) (MIT 18.05: joint distributions and independence, covariance and correlation). The hosted open readings do not cover the multivariate Normal; for that, read Blitzstein & Hwang §7.5.
 - **Articles:**
   - [Maths in a minute: Regression to the mean](https://plus.maths.org/maths-minute-regression-mean) (Plus Magazine)
   - Andrew Stickland, [Coincidence, correlation and chance](https://plus.maths.org/coincidence-correlation-and-chance) (Plus Magazine)
@@ -143,7 +143,7 @@ Each block also has a **block readings PDF** hosted on this site, assembled from
 - **Mar 16–19:** Final exam
 
 - **Blitzstein & Hwang:** Chapter 8, §8.3 Beta (Beta–Binomial conjugacy); Chapter 11, Markov chains (§11.1, §11.3–11.4); Chapter 12, Markov chain Monte Carlo (§12.1 Metropolis–Hastings)
-- **Block readings PDF:** [block05_readings.pdf](readings/block05_readings.pdf) (MIT 18.05: maximum likelihood, Bayesian updating with discrete and continuous priors, posterior prediction, conjugate priors, probability intervals; Grinstead & Snell: Markov chains, stationary distributions). The hosted open readings do not cover MCMC; for that, read Blitzstein & Hwang Chapter 12.
+- **Readings:** [Block 5 readings](readings/block05_readings.pdf) (MIT 18.05: maximum likelihood, Bayesian updating with discrete and continuous priors, posterior prediction, conjugate priors, probability intervals; Grinstead & Snell: Markov chains, stationary distributions). The hosted open readings do not cover MCMC; for that, read Blitzstein & Hwang Chapter 12.
 - **Articles:**
   - [Maths in a minute: Bayes' theorem for beginners](https://plus.maths.org/maths-minute-bayes-theorem-beginners) (Plus Magazine)
   - [Life on the beach with Markov chains](https://plus.maths.org/life-beach-markov-chains) (Plus Magazine)
